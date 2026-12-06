@@ -1,0 +1,933 @@
+<!doctype html>
+<html lang="km">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <title>LH Store - ម្ហូប និង ភេសជ្ជៈ</title>
+
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css"
+    />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Kantumruy+Pro:wght@100..700&display=swap"
+      rel="stylesheet"
+    />
+
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet" />
+
+    <link rel="stylesheet" href="assets/css/style.css" />
+    <link rel="stylesheet" href="assets/css/category.css" />
+  </head>
+
+  <body>
+    <header>
+      <div>
+        <i class="bi bi-telephone"></i>
+        +855 85 20 75 42
+      </div>
+
+      <div class="lang-dropdown">
+        <div class="lang-btn">
+          <span>KH ភាសាខ្មែរ</span>
+          <i class="bi bi-chevron-down"></i>
+        </div>
+        <div class="lang-menu">
+          <a href="food_drink.html" class="lang-item">US English</a>
+          <a href="food_drink_kh.html" class="lang-item">KH ភាសាខ្មែរ</a>
+        </div>
+      </div>
+    </header>
+
+    <section class="section1">
+      <div class="logo">
+        <img src="assets/images/Logo.png" alt="Logo" />
+      </div>
+
+      <div class="search">
+        <input type="text" placeholder="ស្វែងរកទំនិញ..." />
+        <i class="bi bi-search"></i>
+      </div>
+
+      <div class="right-s1">
+        <div class="icons">
+          <i class="bi bi-heart"></i>
+          <i class="bi bi-person"></i>
+          <i class="bi bi-cart3"></i>
+        </div>
+        <div class="money">
+          <p>កន្ត្រកទំនិញរបស់ខ្ញុំ</p>
+          <p>$0.00</p>
+        </div>
+      </div>
+    </section>
+
+    <nav>
+      <a href="health_kh.html">សុខភាព និង សម្រស់</a>
+      <a href="fashion_kh.html">ម៉ូដបុរស</a>
+      <a href="kitchen_kh.html">សម្ភារៈផ្ទះបាយ</a>
+      <a href="food_drink_kh.html" class="active">ចំណីអាហារ និង ភេសជ្ជៈ</a>
+      <a href="contact_kh.html">ទំនាក់ទំនង</a>
+
+      <!-- Mobile Menu -->
+      <div class="mobile-products" id="mobileProducts">
+        <div class="mobile-products-btn" id="mobileProductsBtn">
+          <div class="mobile-products-left">
+            <i class="bi bi-grid"></i>
+            <span>ផលិតផល</span>
+          </div>
+          <i class="bi bi-chevron-down" id="productsArrow"></i>
+        </div>
+
+        <div class="mobile-products-menu">
+          <a href="health_kh.html">
+            <span>សុខភាព និង សម្រស់</span>
+            <i class="bi bi-chevron-right"></i>
+          </a>
+          <a href="fashion_kh.html">
+            <span>ម៉ូដបុរស</span>
+            <i class="bi bi-chevron-right"></i>
+          </a>
+          <a href="kitchen_kh.html">
+            <span>សម្ភារៈផ្ទះបាយ</span>
+            <i class="bi bi-chevron-right"></i>
+          </a>
+          <a href="food_drink_kh.html" class="active">
+            <span>ចំណីអាហារ និង ភេសជ្ជៈ</span>
+            <i class="bi bi-chevron-right"></i>
+          </a>
+          <a href="contact_kh.html">
+            <span>ទំនាក់ទំនង</span>
+            <i class="bi bi-chevron-right"></i>
+          </a>
+        </div>
+      </div>
+    </nav>
+
+    <section class="category-banner">
+      <div class="category-icon" data-aos="zoom-in">
+        <i class="bi bi-fork-knife"></i>
+      </div>
+      <div class="category-title" data-aos="fade-left">
+        <h1>ម្ហូប និង ភេសជ្ជៈ</h1>
+        <p>ផលិតផលចំនួន ៧៤</p>
+      </div>
+    </section>
+
+    <div class="container">
+      <aside class="filter-sidebar" data-aos="fade-right">
+        <div class="filter-title">
+          <i class="bi bi-sliders"></i>
+          តម្រៀបតាម
+        </div>
+
+        <div class="filter-group">
+          <div class="filter-item active">
+            <a href="#alcohol">គ្រឿងស្រវឹង</a>
+          </div>
+          <div class="filter-item">
+            <a href="#food">អាហារ</a>
+          </div>
+          <div class="filter-item">
+            <a href="#coffee">កាហ្វេ</a>
+          </div>
+        </div>
+
+        <div class="filter-group">
+          <div class="filter-item">
+            <a href="index_kh.html" style="color:#000">ទៅកាន់ទំព័រដើម</a>
+          </div>
+        </div>
+      </aside>
+
+      <main>
+        <div class="products-header" data-aos="zoom-in-up">
+          <div class="showing-text">
+            កំពុងបង្ហាញ <strong>២៤</strong> នៃ <strong>៧៤</strong> ផលិតផល
+          </div>
+          <div class="view-options">
+            <button class="view-btn active">
+              <i class="bi bi-grid-fill"></i>
+            </button>
+            <button class="view-btn"><i class="bi bi-list-ul"></i></button>
+          </div>
+        </div>
+
+        <div class="product-grid" data-aos="zoom-in-up">
+          <!-- Alcohol -->
+          <div class="product-card" id="alcohol" data-aos="zoom-in-up">
+            <div class="product-img">
+              <img src="https://bakseymarket.com/api/uploads/products/1779440864305-13.jpg" alt="Champagne brut 375ml" />
+            </div>
+            <div class="product-info">
+              <div class="product-category">គ្រឿងស្រវឹង</div>
+              <div class="product-name">ស្រាシャンパン Brut ទំហំ 375មីលីលីត្រ</div>
+              <div class="rating">
+                <i class="bi bi-star-fill"></i>
+                <strong>៤.៩</strong> <span>(១២)</span>
+              </div>
+              <div class="product-bottom">
+                <div class="price">$35.00 <span>/ ដប</span></div>
+                <div class="product-actions">
+                  <div class="action-btn"><i class="bi bi-eye"></i></div>
+                  <div class="action-btn"><i class="bi bi-cart3"></i></div>
+                  <div class="action-btn"><i class="bi bi-heart"></i></div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="product-card" data-aos="zoom-in-up">
+            <div class="product-img">
+              <img src="https://bakseymarket.com/api/uploads/products/1779440765429-12.jpg" alt="Amancaya 2021" />
+            </div>
+            <div class="product-info">
+              <div class="product-category">គ្រឿងស្រវឹង</div>
+              <div class="product-name">ស្រា Amancaya ឆ្នាំ 2021</div>
+              <div class="rating">
+                <i class="bi bi-star-fill"></i>
+                <strong>៤.៨</strong> <span>(១៥)</span>
+              </div>
+              <div class="product-bottom">
+                <div class="price">$42.00 <span>/ ដប</span></div>
+                <div class="product-actions">
+                  <div class="action-btn"><i class="bi bi-eye"></i></div>
+                  <div class="action-btn"><i class="bi bi-cart3"></i></div>
+                  <div class="action-btn"><i class="bi bi-heart"></i></div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="product-card" data-aos="zoom-in-up">
+            <div class="product-img">
+              <img src="https://bakseymarket.com/api/uploads/products/1779440686701-11.jpg" alt="Les Legendes Bordeaux 2020" />
+            </div>
+            <div class="product-info">
+              <div class="product-category">គ្រឿងស្រវឹង</div>
+              <div class="product-name">ស្រា Les Legendes Bordeaux ឆ្នាំ 2020</div>
+              <div class="rating">
+                <i class="bi bi-star-fill"></i>
+                <strong>៤.៦</strong> <span>(៨)</span>
+              </div>
+              <div class="product-bottom">
+                <div class="price">$30.80 <span>/ ដប</span></div>
+                <div class="product-actions">
+                  <div class="action-btn"><i class="bi bi-eye"></i></div>
+                  <div class="action-btn"><i class="bi bi-cart3"></i></div>
+                  <div class="action-btn"><i class="bi bi-heart"></i></div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="product-card" data-aos="zoom-in-up">
+            <div class="product-img">
+              <img src="https://bakseymarket.com/api/uploads/products/1779440470610-10.jpg" alt="Chateau villa bel air 2016" />
+            </div>
+            <div class="product-info">
+              <div class="product-category">គ្រឿងស្រវឹង</div>
+              <div class="product-name">ស្រា Chateau villa bel air ឆ្នាំ 2016</div>
+              <div class="rating">
+                <i class="bi bi-star-fill"></i>
+                <strong>៥.០</strong> <span>(២០)</span>
+              </div>
+              <div class="product-bottom">
+                <div class="price">$40.60 <span>/ ដប</span></div>
+                <div class="product-actions">
+                  <div class="action-btn"><i class="bi bi-eye"></i></div>
+                  <div class="action-btn"><i class="bi bi-cart3"></i></div>
+                  <div class="action-btn"><i class="bi bi-heart"></i></div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="product-card" data-aos="zoom-in-up">
+            <div class="product-img">
+              <img src="https://bakseymarket.com/api/uploads/products/1779440394019-9.jpg" alt="Atan D'Aussieres 2020" />
+            </div>
+            <div class="product-info">
+              <div class="product-category">គ្រឿងស្រវឹង</div>
+              <div class="product-name">ស្រា Atan D'Aussieres ឆ្នាំ 2020</div>
+              <div class="rating">
+                <i class="bi bi-star-fill"></i>
+                <strong>៤.៧</strong> <span>(៩)</span>
+              </div>
+              <div class="product-bottom">
+                <div class="price">$35.00 <span>/ ដប</span></div>
+                <div class="product-actions">
+                  <div class="action-btn"><i class="bi bi-eye"></i></div>
+                  <div class="action-btn"><i class="bi bi-cart3"></i></div>
+                  <div class="action-btn"><i class="bi bi-heart"></i></div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="product-card" data-aos="zoom-in-up">
+            <div class="product-img">
+              <img src="https://bakseymarket.com/api/uploads/products/1779439776705-8.jpg" alt="Aussieres Rose 2022" />
+            </div>
+            <div class="product-info">
+              <div class="product-category">គ្រឿងស្រវឹង</div>
+              <div class="product-name">ស្រា Aussieres Rose ឆ្នាំ 2022</div>
+              <div class="rating">
+                <i class="bi bi-star-fill"></i>
+                <strong>៤.៥</strong> <span>(៦)</span>
+              </div>
+              <div class="product-bottom">
+                <div class="price">$25.90 <span>/ ដប</span></div>
+                <div class="product-actions">
+                  <div class="action-btn"><i class="bi bi-eye"></i></div>
+                  <div class="action-btn"><i class="bi bi-cart3"></i></div>
+                  <div class="action-btn"><i class="bi bi-heart"></i></div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="product-card" data-aos="zoom-in-up">
+            <div class="product-img">
+              <img src="https://bakseymarket.com/api/uploads/products/1779439674963-7.jpg" alt="Aussieres chardonnay 2022" />
+            </div>
+            <div class="product-info">
+              <div class="product-category">គ្រឿងស្រវឹង</div>
+              <div class="product-name">ស្រា Aussieres chardonnay ឆ្នាំ 2022</div>
+              <div class="rating">
+                <i class="bi bi-star-fill"></i>
+                <strong>៤.៨</strong> <span>(១១)</span>
+              </div>
+              <div class="product-bottom">
+                <div class="price">$25.90 <span>/ ដប</span></div>
+                <div class="product-actions">
+                  <div class="action-btn"><i class="bi bi-eye"></i></div>
+                  <div class="action-btn"><i class="bi bi-cart3"></i></div>
+                  <div class="action-btn"><i class="bi bi-heart"></i></div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="product-card" data-aos="zoom-in-up">
+            <div class="product-img">
+              <img src="https://bakseymarket.com/api/uploads/products/1779439599563-6.jpg" alt="Aussieres Rouge 2021" />
+            </div>
+            <div class="product-info">
+              <div class="product-category">គ្រឿងស្រវឹង</div>
+              <div class="product-name">ស្រា Aussieres Rouge ឆ្នាំ 2021</div>
+              <div class="rating">
+                <i class="bi bi-star-fill"></i>
+                <strong>៤.៤</strong> <span>(៥)</span>
+              </div>
+              <div class="product-bottom">
+                <div class="price">$25.90 <span>/ ដប</span></div>
+                <div class="product-actions">
+                  <div class="action-btn"><i class="bi bi-eye"></i></div>
+                  <div class="action-btn"><i class="bi bi-cart3"></i></div>
+                  <div class="action-btn"><i class="bi bi-heart"></i></div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Food -->
+          <div class="product-card" id="food" data-aos="zoom-in-up">
+            <div class="product-img">
+              <img src="https://bakseymarket.com/api/uploads/products/1779343808475-spicy%20beef.jpg" alt="Spicy Beef Jerky 50g" />
+            </div>
+            <div class="product-info">
+              <div class="product-category">អាហារ</div>
+              <div class="product-name">សាច់គោក្រៀម រសជាតិម្ទេស 50ក្រាម</div>
+              <div class="rating">
+                <i class="bi bi-star-fill"></i>
+                <strong>៤.៨</strong> <span>(១០)</span>
+              </div>
+              <div class="product-bottom">
+                <div class="price">$4.20 <span>/ កំប៉ុង</span></div>
+                <div class="product-actions">
+                  <div class="action-btn"><i class="bi bi-eye"></i></div>
+                  <div class="action-btn"><i class="bi bi-cart3"></i></div>
+                  <div class="action-btn"><i class="bi bi-heart"></i></div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="product-card" data-aos="zoom-in-up">
+            <div class="product-img">
+              <img src="https://bakseymarket.com/api/uploads/products/1779343782822-beef.jpg" alt="Original Beef Jerky 50g" />
+            </div>
+            <div class="product-info">
+              <div class="product-category">អាហារ</div>
+              <div class="product-name">សាច់គោក្រៀម រសជាតិដើម 50ក្រាម</div>
+              <div class="rating">
+                <i class="bi bi-star-fill"></i>
+                <strong>៥.០</strong> <span>(១)</span>
+              </div>
+              <div class="product-bottom">
+                <div class="price">$4.20 <span>/ កំប៉ុង</span></div>
+                <div class="product-actions">
+                  <div class="action-btn"><i class="bi bi-eye"></i></div>
+                  <div class="action-btn"><i class="bi bi-cart3"></i></div>
+                  <div class="action-btn"><i class="bi bi-heart"></i></div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="product-card" data-aos="zoom-in-up">
+            <div class="product-img">
+              <img src="https://bakseymarket.com/api/uploads/products/1779343968624-spicy%20chicken.jpg" alt="Spicy Chicken Jerky 75g" />
+            </div>
+            <div class="product-info">
+              <div class="product-category">អាហារ</div>
+              <div class="product-name">សាច់មាន់ក្រៀម រសជាតិម្ទេស 75ក្រាម</div>
+              <div class="rating">
+                <i class="bi bi-star-fill"></i>
+                <strong>៥.០</strong> <span>(១)</span>
+              </div>
+              <div class="product-bottom">
+                <div class="price">$4.20 <span>/ កំប៉ុង</span></div>
+                <div class="product-actions">
+                  <div class="action-btn"><i class="bi bi-eye"></i></div>
+                  <div class="action-btn"><i class="bi bi-cart3"></i></div>
+                  <div class="action-btn"><i class="bi bi-heart"></i></div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="product-card" data-aos="zoom-in-up">
+            <div class="product-img">
+              <img src="https://bakseymarket.com/api/uploads/products/1779343867185-chicken1.jpg" alt="Original Chicken Jerky 75g" />
+            </div>
+            <div class="product-info">
+              <div class="product-category">អាហារ</div>
+              <div class="product-name">សាច់មាន់ក្រៀម រសជាតិដើម 75ក្រាម</div>
+              <div class="rating">
+                <i class="bi bi-star-fill"></i>
+                <strong>៥.០</strong> <span>(១)</span>
+              </div>
+              <div class="product-bottom">
+                <div class="price">$4.20 <span>/ កំប៉ុង</span></div>
+                <div class="product-actions">
+                  <div class="action-btn"><i class="bi bi-eye"></i></div>
+                  <div class="action-btn"><i class="bi bi-cart3"></i></div>
+                  <div class="action-btn"><i class="bi bi-heart"></i></div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="product-card" data-aos="zoom-in-up">
+            <div class="product-img">
+              <img src="https://bakseymarket.com/api/uploads/products/1777972247623-Cashew%20nut%20500g.jpg" alt="Cashew nut 500g" />
+            </div>
+            <div class="product-info">
+              <div class="product-category">អាហារ</div>
+              <div class="product-name">គ្រាប់ស្វាយចន្ទី 500ក្រាម</div>
+              <div class="rating">
+                <i class="bi bi-star-fill"></i>
+                <strong>៤.៩</strong> <span>(១៦)</span>
+              </div>
+              <div class="product-bottom">
+                <div class="price">$7.00 <span>/ កញ្ចប់</span></div>
+                <div class="product-actions">
+                  <div class="action-btn"><i class="bi bi-eye"></i></div>
+                  <div class="action-btn"><i class="bi bi-cart3"></i></div>
+                  <div class="action-btn"><i class="bi bi-heart"></i></div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="product-card" data-aos="zoom-in-up">
+            <div class="product-img">
+              <img src="https://bakseymarket.com/api/uploads/products/1777970699438-cookie-coffee-bottle.jpg" alt="Cambodian coffee cookie 150g" />
+            </div>
+            <div class="product-info">
+              <div class="product-category">អាហារ</div>
+              <div class="product-name">នំខូគីកាហ្វេខ្មែរ 150ក្រាម</div>
+              <div class="rating">
+                <i class="bi bi-star-fill"></i>
+                <strong>៤.៦</strong> <span>(៧)</span>
+              </div>
+              <div class="product-bottom">
+                <div class="price">$2.50 <span>/ កំប៉ុង</span></div>
+                <div class="product-actions">
+                  <div class="action-btn"><i class="bi bi-eye"></i></div>
+                  <div class="action-btn"><i class="bi bi-cart3"></i></div>
+                  <div class="action-btn"><i class="bi bi-heart"></i></div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="product-card" data-aos="zoom-in-up">
+            <div class="product-img">
+              <img src="https://bakseymarket.com/api/uploads/products/1777970699438-cookie-coffee-bottle.jpg" alt="Cambodian coconut cookie 150g" />
+            </div>
+            <div class="product-info">
+              <div class="product-category">អាហារ</div>
+              <div class="product-name">នំខូគីដូងខ្មែរ 150ក្រាម</div>
+              <div class="rating">
+                <i class="bi bi-star-fill"></i>
+                <strong>៤.៧</strong> <span>(៩)</span>
+              </div>
+              <div class="product-bottom">
+                <div class="price">$2.50 <span>/ កំប៉ុង</span></div>
+                <div class="product-actions">
+                  <div class="action-btn"><i class="bi bi-eye"></i></div>
+                  <div class="action-btn"><i class="bi bi-cart3"></i></div>
+                  <div class="action-btn"><i class="bi bi-heart"></i></div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="product-card" data-aos="zoom-in-up">
+            <div class="product-img">
+              <img src="https://bakseymarket.com/api/uploads/products/1777971173259-coconut-cookie-bottle.jpg" alt="Cambodian sesame cookie 150g" />
+            </div>
+            <div class="product-info">
+              <div class="product-category">អាហារ</div>
+              <div class="product-name">នំខូគីល្ងខ្មែរ 150ក្រាម</div>
+              <div class="rating">
+                <i class="bi bi-star-fill"></i>
+                <strong>៤.៥</strong> <span>(៥)</span>
+              </div>
+              <div class="product-bottom">
+                <div class="price">$2.50 <span>/ កំប៉ុង</span></div>
+                <div class="product-actions">
+                  <div class="action-btn"><i class="bi bi-eye"></i></div>
+                  <div class="action-btn"><i class="bi bi-cart3"></i></div>
+                  <div class="action-btn"><i class="bi bi-heart"></i></div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="product-card" data-aos="zoom-in-up">
+            <div class="product-img">
+              <img src="https://bakseymarket.com/api/uploads/products/1777967209618-cookie-coconut.jpg" alt="Cambodian dried coconut cookie 150g" />
+            </div>
+            <div class="product-info">
+              <div class="product-category">អាហារ</div>
+              <div class="product-name">នំខូគីដូងក្រៀមខ្មែរ 150ក្រាម</div>
+              <div class="rating">
+                <i class="bi bi-star-fill"></i>
+                <strong>៤.៨</strong> <span>(១២)</span>
+              </div>
+              <div class="product-bottom">
+                <div class="price">$3.00 <span>/ ប្រអប់</span></div>
+                <div class="product-actions">
+                  <div class="action-btn"><i class="bi bi-eye"></i></div>
+                  <div class="action-btn"><i class="bi bi-cart3"></i></div>
+                  <div class="action-btn"><i class="bi bi-heart"></i></div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="product-card" data-aos="zoom-in-up">
+            <div class="product-img">
+              <img src="https://bakseymarket.com/api/uploads/products/1777967045937-cookie-cashew.jpg" alt="Cambodian cashew nut cookie 150g" />
+            </div>
+            <div class="product-info">
+              <div class="product-category">អាហារ</div>
+              <div class="product-name">នំខូគីគ្រាប់ស្វាយចន្ទីខ្មែរ 150ក្រាម</div>
+              <div class="rating">
+                <i class="bi bi-star-fill"></i>
+                <strong>៤.៦</strong> <span>(៨)</span>
+              </div>
+              <div class="product-bottom">
+                <div class="price">$3.00 <span>/ ប្រអប់</span></div>
+                <div class="product-actions">
+                  <div class="action-btn"><i class="bi bi-eye"></i></div>
+                  <div class="action-btn"><i class="bi bi-cart3"></i></div>
+                  <div class="action-btn"><i class="bi bi-heart"></i></div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="product-card" data-aos="zoom-in-up">
+            <div class="product-img">
+              <img src="https://bakseymarket.com/api/uploads/products/1777966302256-cashew%20nut.jpg" alt="Cambodian cashew nut 200g" />
+            </div>
+            <div class="product-info">
+              <div class="product-category">អាហារ</div>
+              <div class="product-name">គ្រាប់ស្វាយចន្ទីខ្មែរ 200ក្រាម</div>
+              <div class="rating">
+                <i class="bi bi-star-fill"></i>
+                <strong>៤.៩</strong> <span>(១៥)</span>
+              </div>
+              <div class="product-bottom">
+                <div class="price">$4.50 <span>/ ប្រអប់</span></div>
+                <div class="product-actions">
+                  <div class="action-btn"><i class="bi bi-eye"></i></div>
+                  <div class="action-btn"><i class="bi bi-cart3"></i></div>
+                  <div class="action-btn"><i class="bi bi-heart"></i></div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="product-card" data-aos="zoom-in-up">
+            <div class="product-img">
+              <img src="https://bakseymarket.com/api/uploads/products/1777966458036-dried%20pine.jpg" alt="Cambodian dried pineapple 200g" />
+            </div>
+            <div class="product-info">
+              <div class="product-category">អាហារ</div>
+              <div class="product-name">ម្នាស់ក្រៀមខ្មែរ 200ក្រាម</div>
+              <div class="rating">
+                <i class="bi bi-star-fill"></i>
+                <strong>៤.៧</strong> <span>(១០)</span>
+              </div>
+              <div class="product-bottom">
+                <div class="price">$4.50 <span>/ ប្រអប់</span></div>
+                <div class="product-actions">
+                  <div class="action-btn"><i class="bi bi-eye"></i></div>
+                  <div class="action-btn"><i class="bi bi-cart3"></i></div>
+                  <div class="action-btn"><i class="bi bi-heart"></i></div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="product-card" data-aos="zoom-in-up">
+            <div class="product-img">
+              <img src="https://bakseymarket.com/api/uploads/products/1777963454465-dried%20coconut.jpg" alt="Cambodian dried coconut 100g" />
+            </div>
+            <div class="product-info">
+              <div class="product-category">អាហារ</div>
+              <div class="product-name">ដូងក្រៀមខ្មែរ 100ក្រាម</div>
+              <div class="rating">
+                <i class="bi bi-star-fill"></i>
+                <strong>៤.៥</strong> <span>(៦)</span>
+              </div>
+              <div class="product-bottom">
+                <div class="price">$3.00 <span>/ ប្រអប់</span></div>
+                <div class="product-actions">
+                  <div class="action-btn"><i class="bi bi-eye"></i></div>
+                  <div class="action-btn"><i class="bi bi-cart3"></i></div>
+                  <div class="action-btn"><i class="bi bi-heart"></i></div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="product-card" data-aos="zoom-in-up">
+            <div class="product-img">
+              <img src="https://bakseymarket.com/api/uploads/products/1777966609779-dried%20mango.jpg" alt="Cambodian dried mango 500g" />
+            </div>
+            <div class="product-info">
+              <div class="product-category">អាហារ</div>
+              <div class="product-name">ស្វាយចន្ទី/ស្វាយក្រៀមខ្មែរ 500ក្រាម</div>
+              <div class="rating">
+                <i class="bi bi-star-fill"></i>
+                <strong>៥.០</strong> <span>(១៨)</span>
+              </div>
+              <div class="product-bottom">
+                <div class="price">$5.50 <span>/ កញ្ចប់</span></div>
+                <div class="product-actions">
+                  <div class="action-btn"><i class="bi bi-eye"></i></div>
+                  <div class="action-btn"><i class="bi bi-cart3"></i></div>
+                  <div class="action-btn"><i class="bi bi-heart"></i></div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="product-card" data-aos="zoom-in-up">
+            <div class="product-img">
+              <img src="https://bakseymarket.com/api/uploads/products/1777962550036-dired%20mango%20svay%20angkor-1.jpg" alt="Cambodian dried mango 200g" />
+            </div>
+            <div class="product-info">
+              <div class="product-category">អាហារ</div>
+              <div class="product-name">ស្វាយក្រៀមខ្មែរ 200ក្រាម</div>
+              <div class="rating">
+                <i class="bi bi-star-fill"></i>
+                <strong>៤.៤</strong> <span>(៥)</span>
+              </div>
+              <div class="product-bottom">
+                <div class="price">$3.00 <span>/ ប្រអប់</span></div>
+                <div class="product-actions">
+                  <div class="action-btn"><i class="bi bi-eye"></i></div>
+                  <div class="action-btn"><i class="bi bi-cart3"></i></div>
+                  <div class="action-btn"><i class="bi bi-heart"></i></div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="product-card" data-aos="zoom-in-up">
+            <div class="product-img">
+              <img src="https://bakseymarket.com/api/uploads/products/1774943298516-C4.jpg" alt="SOVANN CAPSULE COFFEE" />
+            </div>
+            <div class="product-info">
+              <div class="product-category">អាហារ</div>
+              <div class="product-name">កាហ្វេកាប់ស៊ូល SOVANN (រ៉ូប៊ូស្តា)</div>
+              <div class="rating">
+                <i class="bi bi-star-fill"></i>
+                <strong>៤.៩</strong> <span>(១៤)</span>
+              </div>
+              <div class="product-bottom">
+                <div class="price">$7.50 <span>/ ប្រអប់</span></div>
+                <div class="product-actions">
+                  <div class="action-btn"><i class="bi bi-eye"></i></div>
+                  <div class="action-btn"><i class="bi bi-cart3"></i></div>
+                  <div class="action-btn"><i class="bi bi-heart"></i></div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Coffee -->
+          <div class="product-card" id="coffee" data-aos="zoom-in-up">
+            <div class="product-img">
+              <img src="https://bakseymarket.com/api/uploads/products/1774942591293-SV4.jpg" alt="SOVANN SPECIALTY DRIP COFFEE" />
+            </div>
+            <div class="product-info">
+              <div class="product-category">កាហ្វេ</div>
+              <div class="product-name">កាហ្វេតក់ពិសេស SOVANN</div>
+              <div class="rating">
+                <i class="bi bi-star-fill"></i>
+                <strong>០.០</strong> <span>(០)</span>
+              </div>
+              <div class="product-bottom">
+                <div class="price">$7.00 <span>/ ប្រអប់</span></div>
+                <div class="product-actions">
+                  <div class="action-btn"><i class="bi bi-eye"></i></div>
+                  <div class="action-btn"><i class="bi bi-cart3"></i></div>
+                  <div class="action-btn"><i class="bi bi-heart"></i></div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="product-card" data-aos="zoom-in-up">
+            <div class="product-img">
+              <img src="https://bakseymarket.com/api/uploads/products/1774942445550-Pr-Ro1.jpg" alt="ROBUSTA DRIP COFFEE" />
+            </div>
+            <div class="product-info">
+              <div class="product-category">កាហ្វេ</div>
+              <div class="product-name">កាហ្វេតក់ រ៉ូប៊ូស្តា (ROBUSTA DRIP COFFEE)</div>
+              <div class="rating">
+                <i class="bi bi-star-fill"></i>
+                <strong>០.០</strong> <span>(០)</span>
+              </div>
+              <div class="product-bottom">
+                <div class="price">$4.50 <span>/ ប្រអប់</span></div>
+                <div class="product-actions">
+                  <div class="action-btn"><i class="bi bi-eye"></i></div>
+                  <div class="action-btn"><i class="bi bi-cart3"></i></div>
+                  <div class="action-btn"><i class="bi bi-heart"></i></div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="product-card" data-aos="zoom-in-up">
+            <div class="product-img">
+              <img src="https://bakseymarket.com/api/uploads/products/1774942231029-DSC08986.jpg" alt="ARABICA DRIP COFFEE" />
+            </div>
+            <div class="product-info">
+              <div class="product-category">កាហ្វេ</div>
+              <div class="product-name">កាហ្វេតក់ អារ៉ាប៊ីកា (ARABICA DRIP COFFEE)</div>
+              <div class="rating">
+                <i class="bi bi-star-fill"></i>
+                <strong>០.០</strong> <span>(០)</span>
+              </div>
+              <div class="product-bottom">
+                <div class="price">$7.00 <span>/ ប្រអប់</span></div>
+                <div class="product-actions">
+                  <div class="action-btn"><i class="bi bi-eye"></i></div>
+                  <div class="action-btn"><i class="bi bi-cart3"></i></div>
+                  <div class="action-btn"><i class="bi bi-heart"></i></div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="product-card" data-aos="zoom-in-up">
+            <div class="product-img">
+              <img src="https://bakseymarket.com/api/uploads/products/1774941946600-DSC08939.jpg" alt="KESOR" />
+            </div>
+            <div class="product-info">
+              <div class="product-category">កាហ្វេ</div>
+              <div class="product-name">កេសរ KESOR</div>
+              <div class="rating">
+                <i class="bi bi-star-fill"></i>
+                <strong>០.០</strong> <span>(០)</span>
+              </div>
+              <div class="product-bottom">
+                <div class="price">$14.00 <span>/ កញ្ចប់</span></div>
+                <div class="product-actions">
+                  <div class="action-btn"><i class="bi bi-eye"></i></div>
+                  <div class="action-btn"><i class="bi bi-cart3"></i></div>
+                  <div class="action-btn"><i class="bi bi-heart"></i></div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="product-card" data-aos="zoom-in-up">
+            <div class="product-img">
+              <img src="https://bakseymarket.com/api/uploads/products/1774941779326-DSC08947.jpg" alt="CHAN" />
+            </div>
+            <div class="product-info">
+              <div class="product-category">កាហ្វេ</div>
+              <div class="product-name">ចន្ទន៍ CHAN</div>
+              <div class="rating">
+                <i class="bi bi-star-fill"></i>
+                <strong>០.០</strong> <span>(០)</span>
+              </div>
+              <div class="product-bottom">
+                <div class="price">$9.50 <span>/ កញ្ចប់</span></div>
+                <div class="product-actions">
+                  <div class="action-btn"><i class="bi bi-eye"></i></div>
+                  <div class="action-btn"><i class="bi bi-cart3"></i></div>
+                  <div class="action-btn"><i class="bi bi-heart"></i></div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="product-card" data-aos="zoom-in-up">
+            <div class="product-img">
+              <img src="https://bakseymarket.com/api/uploads/products/1774941342082-DSC08954.jpg" alt="KHLOEM" />
+            </div>
+            <div class="product-info">
+              <div class="product-category">កាហ្វេ</div>
+              <div class="product-name">ខ្លឹម KHLOEM</div>
+              <div class="rating">
+                <i class="bi bi-star-fill"></i>
+                <strong>០.០</strong> <span>(០)</span>
+              </div>
+              <div class="product-bottom">
+                <div class="price">$7.50 <span>/ កញ្ចប់</span></div>
+                <div class="product-actions">
+                  <div class="action-btn"><i class="bi bi-eye"></i></div>
+                  <div class="action-btn"><i class="bi bi-cart3"></i></div>
+                  <div class="action-btn"><i class="bi bi-heart"></i></div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="product-card" data-aos="zoom-in-up">
+            <div class="product-img">
+              <img src="https://bakseymarket.com/api/uploads/products/1774940994635-DSC08966.jpg" alt="Robusta Natural Anaerobic" />
+            </div>
+            <div class="product-info">
+              <div class="product-category">កាហ្វេ</div>
+              <div class="product-name">រ៉ូប៊ូស្តា ធម្មជាតិ អានែរ៉ូប៊ិក (Robusta Natural Anaerobic)</div>
+              <div class="rating">
+                <i class="bi bi-star-fill"></i>
+                <strong>០.០</strong> <span>(០)</span>
+              </div>
+              <div class="product-bottom">
+                <div class="price">$7.00 <span>/ កញ្ចប់</span></div>
+                <div class="product-actions">
+                  <div class="action-btn"><i class="bi bi-eye"></i></div>
+                  <div class="action-btn"><i class="bi bi-cart3"></i></div>
+                  <div class="action-btn"><i class="bi bi-heart"></i></div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="product-card" data-aos="zoom-in-up">
+            <div class="product-img">
+              <img src="https://bakseymarket.com/api/uploads/products/1774861101719-Render_Mockup_1600_1200_2025-11-11%20(7).jpg" alt="Banana powder" />
+            </div>
+            <div class="product-info">
+              <div class="product-category">កាហ្វេ</div>
+              <div class="product-name">ម្សៅចេក (ប្រអប់ធំ)</div>
+              <div class="rating">
+                <i class="bi bi-star-fill"></i>
+                <strong>០.០</strong> <span>(០)</span>
+              </div>
+              <div class="product-bottom">
+                <div class="price">$17.00 <span>/ កញ្ចប់</span></div>
+                <div class="product-actions">
+                  <div class="action-btn"><i class="bi bi-eye"></i></div>
+                  <div class="action-btn"><i class="bi bi-cart3"></i></div>
+                  <div class="action-btn"><i class="bi bi-heart"></i></div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </main>
+    </div>
+
+    <footer>
+      <div class="newsletter">
+        <div>
+          <h2>ជាវប្រចាំដើម្បីទទួលបានព័ត៌មានថ្មីៗ</h2>
+          <p>ទទួលបានព័ត៌មានថ្មីៗអំពីផលិតផល និងការផ្តល់ជូនពិសេសៗ!</p>
+        </div>
+        <div class="subscribe">
+          <input type="email" placeholder="បញ្ចូលអ៊ីមែលរបស់អ្នក" />
+          <button type="button">ចុះឈ្មោះជាវ</button>
+        </div>
+      </div>
+
+      <div class="footer-main">
+        <div class="footer-logo">
+          <img src="assets/images/Logo.png" alt="ឡូហ្គោ" />
+          <p>
+            ទីតាំងតែមួយគត់សម្រាប់រាល់តម្រូវការទិញទំនិញរបស់អ្នក។
+            ផលិតផលមានគុណភាពពីអ្នកលក់ដែលគួរឱ្យទុកចិត្ត។
+          </p>
+          <div class="social">
+            <i class="bi bi-facebook"></i>
+            <i class="bi bi-twitter"></i>
+            <i class="bi bi-instagram"></i>
+            <i class="bi bi-youtube"></i>
+          </div>
+        </div>
+
+        <div class="footer-col">
+          <h3>តំណរភ្ជាប់រហ័ស</h3>
+          <p>អំពីពួកយើង</p>
+          <p>ទំនាក់ទំនង</p>
+          <p>សំណួរញឹកញាប់</p>
+        </div>
+
+        <div class="footer-col">
+          <h3>គណនីរបស់ខ្ញុំ</h3>
+          <p>ប្រវត្តិរូបរបស់ខ្ញុំ</p>
+          <p>ប្រវត្តិនៃការបញ្ជាទិញ</p>
+          <p>ទំនិញដែលបានចំណាំ</p>
+        </div>
+
+        <div class="footer-col contact">
+          <h3>ព័ត៌មានទំនាក់ទំនង</h3>
+          <p>
+            <i class="bi bi-geo-alt"></i>
+            ផ្ទះលេខ 1891 បុរីអាតវូដ, ផ្លូវ 110E, សង្កាត់ទឹកថ្លា, ខណ្ឌសែនសុខ, រាជធានីភ្នំពេញ
+          </p>
+          <p>
+            <i class="bi bi-telephone"></i>
+            +855 85 20 75 42
+          </p>
+          <p>
+            <i class="bi bi-envelope"></i>
+            kimliheng95@gmail.com
+          </p>
+        </div>
+      </div>
+    </footer>
+
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script src="assets/js/main.js"></script>
+  </body>
+</html>
