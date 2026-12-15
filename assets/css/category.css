@@ -580,9 +580,10 @@
     height: auto;
     padding: 0;
     display: block;
+    position: -webkit-sticky;
     position: sticky;
     top: 0;
-    z-index: 2000;
+    z-index: 9999;
     overflow: visible;
   }
 
@@ -730,27 +731,35 @@
     margin-top: 7px;
   }
 
-  .product-bottom {
+  .product-bottom,
+  .card-bottom,
+  .product-bottom-row {
     gap: 5px;
     min-width: 0;
   }
 
-  .product-bottom .price {
+  .product-bottom .price,
+  .card-bottom .price,
+  .product-bottom-row .price {
     font-size: 14px;
     min-width: 0;
     overflow: hidden;
     text-overflow: ellipsis;
   }
 
-  .product-bottom .price span {
+  .product-bottom .price span,
+  .card-bottom .price span,
+  .product-bottom-row .price span {
     font-size: 9px;
   }
 
-  .product-actions {
+  .product-actions,
+  .card-icons {
     gap: 3px;
   }
 
-  .action-btn {
+  .action-btn,
+  .card-icons i {
     width: 27px;
     height: 27px;
     font-size: 10px;
@@ -845,25 +854,33 @@
     margin-top: 6px;
   }
 
-  .product-bottom {
+  .product-bottom,
+  .card-bottom,
+  .product-bottom-row {
     padding-top: 7px;
     gap: 4px;
   }
 
-  .product-bottom .price {
+  .product-bottom .price,
+  .card-bottom .price,
+  .product-bottom-row .price {
     font-size: 13px;
     line-height: 1.2;
   }
 
-  .product-bottom .price span {
+  .product-bottom .price span,
+  .card-bottom .price span,
+  .product-bottom-row .price span {
     font-size: 8px;
   }
 
-  .product-actions {
+  .product-actions,
+  .card-icons {
     gap: 2px;
   }
 
-  .action-btn {
+  .action-btn,
+  .card-icons i {
     width: 25px;
     height: 25px;
     font-size: 9px;
@@ -924,24 +941,32 @@
     margin-top: 5px;
   }
 
-  .product-bottom {
+  .product-bottom,
+  .card-bottom,
+  .product-bottom-row {
     gap: 3px;
     padding-top: 6px;
   }
 
-  .product-bottom .price {
+  .product-bottom .price,
+  .card-bottom .price,
+  .product-bottom-row .price {
     font-size: 12px;
   }
 
-  .product-bottom .price span {
+  .product-bottom .price span,
+  .card-bottom .price span,
+  .product-bottom-row .price span {
     font-size: 7px;
   }
 
-  .product-actions {
+  .product-actions,
+  .card-icons {
     gap: 2px;
   }
 
-  .action-btn {
+  .action-btn,
+  .card-icons i {
     width: 23px;
     height: 23px;
     font-size: 8px;
@@ -980,23 +1005,31 @@
     gap: 2px;
   }
 
-  .product-bottom {
+  .product-bottom,
+  .card-bottom,
+  .product-bottom-row {
     gap: 2px;
   }
 
-  .product-bottom .price {
+  .product-bottom .price,
+  .card-bottom .price,
+  .product-bottom-row .price {
     font-size: 11px;
   }
 
-  .product-bottom .price span {
+  .product-bottom .price span,
+  .card-bottom .price span,
+  .product-bottom-row .price span {
     font-size: 6px;
   }
 
-  .product-actions {
+  .product-actions,
+  .card-icons {
     gap: 1px;
   }
 
-  .action-btn {
+  .action-btn,
+  .card-icons i {
     width: 21px;
     height: 21px;
     font-size: 7px;

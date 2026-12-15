@@ -1152,10 +1152,15 @@ document.addEventListener("DOMContentLoaded", function () {
   backToTop.innerHTML = `<i class="bi bi-arrow-up"></i>`;
   document.body.appendChild(backToTop);
 
+  const navEl = document.querySelector("nav");
   window.addEventListener(
     "scroll",
     () => {
-      backToTop.classList.toggle("visible", window.scrollY > 360);
+      const y = window.scrollY;
+      backToTop.classList.toggle("visible", y > 360);
+      if (navEl) {
+        navEl.classList.toggle("is-scrolled", y > 120);
+      }
     },
     { passive: true },
   );

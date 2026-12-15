@@ -427,9 +427,11 @@
     height: auto;
     padding: 0;
     display: block;
+    position: -webkit-sticky;
     position: sticky;
     top: 0;
-    z-index: 3000;
+    z-index: 9999;
+    overflow: visible;
   }
 
   nav > a {

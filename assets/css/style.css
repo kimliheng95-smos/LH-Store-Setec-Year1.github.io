@@ -35,12 +35,15 @@
 html {
   scroll-behavior: smooth;
   scroll-padding-top: 140px;
+  overflow-x: clip;
+  max-width: 100%;
 }
 
 body {
   background: var(--bg-page);
   color: var(--text-main);
-  overflow-x: hidden;
+  overflow-x: clip;
+  max-width: 100%;
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
 }
@@ -51,7 +54,7 @@ body {
 
 .sticky-header-wrapper {
   position: relative;
-  z-index: 1000;
+  z-index: 10000;
   background: var(--surface);
 }
 
@@ -65,6 +68,8 @@ header {
   background: #fafafa;
   color: var(--text-muted);
   font-size: 13px;
+  position: relative;
+  z-index: 10002;
 }
 
 header > div:first-child {
@@ -145,6 +150,8 @@ header > div:first-child i {
   align-items: center;
   justify-content: space-between;
   gap: 24px;
+  position: relative;
+  z-index: 10001;
 }
 
 .logo {
@@ -307,10 +314,16 @@ nav {
   gap: 10px;
   color: white;
   font-weight: 600;
+  position: -webkit-sticky;
   position: sticky;
   top: 0;
   z-index: 9999;
   box-shadow: 0 4px 14px rgba(215, 25, 32, 0.22);
+  transition: box-shadow 0.25s ease;
+}
+
+nav.is-scrolled {
+  box-shadow: 0 8px 24px rgba(15, 23, 42, 0.24);
 }
 
 .nav-toggle {
@@ -362,6 +375,35 @@ nav a.active {
 }
 
 @media (max-width: 1000px) {
+  header {
+    height: 38px;
+    padding: 0 16px;
+    font-size: 12px;
+  }
+
+  .newsletter {
+    padding: 32px 16px;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 18px;
+  }
+
+  .subscribe {
+    width: 100%;
+    flex-direction: column;
+  }
+
+  .subscribe input,
+  .subscribe button {
+    width: 100%;
+  }
+
+  .footer-main {
+    padding: 36px 16px;
+    grid-template-columns: 1fr;
+    gap: 28px;
+  }
+
   .section1 {
     display: grid;
     grid-template-columns: auto 1fr;
@@ -1064,6 +1106,14 @@ footer {
 }
 
 @media (max-width: 480px) {
+  header {
+    padding: 0 12px;
+    font-size: 11.5px;
+  }
+  .lh-drawer {
+    width: 100%;
+    max-width: 100vw;
+  }
   .section1 {
     padding: 10px 12px;
     gap: 8px 10px;
